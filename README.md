@@ -139,10 +139,7 @@ JSON-RPC: `https://mainnet.base.org`, overridable with `rpc_url`.
 
 ## Agno toolkit draft
 
-A local `UsdctoFiatTools` draft lives in [`examples/agno/`](examples/agno/).
-It is a copy-ready scaffold for a future `agno-agi/agno` PR (`agno[usdctofiat]`).
-It is not an installable Agno first-party tool. Do not open that host PR
-while the external cap is full. Mode is required. No private-key constructor.
+The [Agno toolkit draft](examples/agno/) is a local scaffold. External host submission requires an open slot and explicit authorization.
 
 ## Licence
 
