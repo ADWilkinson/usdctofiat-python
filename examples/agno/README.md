@@ -1,20 +1,12 @@
-# Agno toolkit draft (not a first-party Agno tool)
+# Agno toolkit draft
 
-USDCtoFiat by Galleon Labs. Built on the public Peer/ZKP2P protocol. Not a Peer Cash product.
-
-This folder is a **local draft** of `UsdctoFiatTools` so we can open
-[`agno-agi/agno`](https://github.com/agno-agi/agno) the day an external
-SDK-host slot frees. It is **not** an installable Agno extra. It is **not**
-published. Do **not** open a PR against `agno-agi/agno` from this tree.
-
-External cap is 2/2 (AgentKit #1442, Bankr #639). Agno waits.
+This is a local scaffold for USDCtoFiat by Galleon Labs, built on Peer/ZKP2P. It is independent of Peer Cash and is not a first-party Agno tool. The external host slots are assigned to AgentKit and Bankr. Keep this draft local until a slot is reassigned. Any other host submission or PyPI publication requires separate authorization.
 
 ## What this wraps
 
 `usdctofiat.cashout(mode="fast"|"best")` plus `watch`, `withdraw`/`close`,
 `deposits`, `estimate`. Mode is required on every mutating or priced call.
-There is no constructor default to Fast or Best. There is no private-key
-constructor — inject a signer callback or take the unsigned `prepare` path.
+Inject a signer callback or use the unsigned `prepare` path.
 
 ## Copy map (when Link assigns the slot)
 
@@ -38,10 +30,3 @@ Before opening the host PR: drop the draft-only `Toolkit` fallback in
 title the PR `[feat] …`, disclose AI authorship. Prefer waiting for a PyPI
 `usdctofiat` so the extra is real; if the slot must be used first, the toolkit
 already talks to this personal package.
-
-## Not this folder
-
-- No PR to `agno-agi/agno`
-- No CrewAI / Dify / CAMEL / Langflow / Hermes host PRs
-- No PyPI publish
-- No Peer Cash branding
