@@ -1,6 +1,6 @@
 # usdctofiat
 
-USDCtoFiat by Galleon Labs. Python client for non-custodial USDC-to-fiat cash-out on Base.
+USDCtoFiat. Python client for non-custodial USDC-to-fiat cash-out on Base.
 
 Built on the public Peer/ZKP2P protocol. Not a Peer Cash product. Not Peerlytics.
 
